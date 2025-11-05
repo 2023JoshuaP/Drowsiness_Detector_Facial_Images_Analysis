@@ -2,3 +2,5 @@ data_frames
 DSM_Dataset-HDTV720
 models
 venv
+test_output
+test.py
